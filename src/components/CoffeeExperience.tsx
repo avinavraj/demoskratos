@@ -13,10 +13,10 @@ export function CoffeeExperience() {
       className="relative bg-cream px-3 py-4 sm:px-5 sm:py-6"
     >
       <div className="mx-auto max-w-[1440px] overflow-hidden rounded-[28px] bg-espresso-dark p-5 text-cream sm:rounded-[34px] sm:p-8 lg:p-10">
-        {/* Tight Dark Bento Grid */}
-        <div className="grid grid-cols-1 gap-3.5 sm:gap-4 lg:grid-cols-12">
+        {/* Tight Dark Bento Grid: balanced 1-col mobile, 2x2 tablet, 5+7 / 3+3+3+3 desktop */}
+        <div className="grid grid-cols-1 items-stretch gap-3.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-12">
           {/* Header Cell */}
-          <div className="flex flex-col justify-between rounded-[22px] bg-cream/[0.04] p-6 sm:p-8 lg:col-span-5">
+          <div className="flex h-full flex-col justify-between rounded-[22px] bg-cream/[0.04] p-6 sm:col-span-2 sm:p-8 lg:col-span-5">
             <div>
               <EditorialReveal>
                 <p className="mb-3 text-[11px] font-bold tracking-[0.2em] text-warm-orange uppercase">
@@ -42,13 +42,13 @@ export function CoffeeExperience() {
           </div>
 
           {/* Wide Barista Action Photo Cell */}
-          <div className="overflow-hidden rounded-[22px] bg-charcoal lg:col-span-7">
+          <div className="h-full overflow-hidden rounded-[22px] bg-charcoal sm:col-span-2 lg:col-span-7">
             <EditorialImageReveal className="h-full">
               <img
                 src={EXPERIENCE_MEDIA.barista.image}
                 alt={EXPERIENCE_MEDIA.barista.alt}
                 loading="lazy"
-                className="aspect-[3/2] h-full w-full object-cover"
+                className="aspect-[3/2] h-full w-full object-cover lg:aspect-auto lg:min-h-[360px]"
               />
             </EditorialImageReveal>
           </div>
@@ -58,7 +58,7 @@ export function CoffeeExperience() {
             <EditorialReveal
               key={pillar.index}
               delay={0.05 * idx}
-              className={`flex flex-col justify-between rounded-[22px] p-6 lg:col-span-3 ${
+              className={`flex h-full flex-col justify-between rounded-[22px] p-6 sm:col-span-1 lg:col-span-3 ${
                 idx === 1
                   ? 'bg-burnt text-cream'
                   : 'border border-cream/12 bg-cream/[0.05] text-cream'

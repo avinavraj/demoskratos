@@ -13,10 +13,10 @@ export function BrandStory() {
       className="relative bg-cream py-16 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-12">
-        {/* Tight 12-Column Interlocking Story Bento */}
-        <div className="grid grid-cols-1 gap-3.5 sm:gap-4 lg:grid-cols-12">
+        {/* Tight 12-Column Interlocking Story Bento (6 | 3 | 3 on desktop, balanced 2-col on tablet) */}
+        <div className="grid grid-cols-1 items-stretch gap-3.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-12">
           {/* Cell 1: Large Story Copy Card */}
-          <div className="poster-grid-lines flex flex-col justify-between rounded-[26px] border border-espresso/12 bg-stage p-7 sm:p-10 lg:col-span-6 lg:row-span-2 lg:p-12">
+          <div className="poster-grid-lines flex h-full flex-col justify-between rounded-[26px] border border-espresso/12 bg-stage p-7 sm:col-span-2 sm:p-10 lg:col-span-6 lg:p-12">
             <div>
               <EditorialReveal>
                 <p className="mb-3 text-[11px] font-bold tracking-[0.2em] text-burnt uppercase">
@@ -50,8 +50,8 @@ export function BrandStory() {
             </EditorialReveal>
           </div>
 
-          {/* Cell 2: Tall Roastery Photo */}
-          <div className="overflow-hidden rounded-[26px] bg-stage lg:col-span-3 lg:row-span-2">
+          {/* Cell 2: Full-Height Roastery Photo */}
+          <div className="h-full overflow-hidden rounded-[26px] bg-stage sm:col-span-1 lg:col-span-3">
             <EditorialImageReveal className="h-full">
               <img
                 src={STORY_MEDIA.image}
@@ -62,49 +62,50 @@ export function BrandStory() {
             </EditorialImageReveal>
           </div>
 
-          {/* Cell 3: Dark Espresso Roast Cadence Tile */}
-          <EditorialReveal
-            delay={0.08}
-            className="flex flex-col justify-between rounded-[26px] bg-espresso-dark p-6 text-cream lg:col-span-3"
-          >
-            <p className="text-[10.5px] font-bold tracking-[0.18em] text-warm-orange uppercase">
-              Roast Schedule
-            </p>
-            <div className="mt-6">
-              <p className="font-display text-5xl leading-none text-cream tabular-nums">
-                12 kg
+          {/* Cell 3 + 4 Wrapper: Equal-height stacked rail on desktop, clean paired rail on tablet */}
+          <div className="flex h-full flex-col gap-3.5 sm:col-span-1 sm:gap-4 lg:col-span-3">
+            <EditorialReveal
+              delay={0.08}
+              className="flex flex-1 flex-col justify-between rounded-[26px] bg-espresso-dark p-6 text-cream"
+            >
+              <p className="text-[10.5px] font-bold tracking-[0.18em] text-warm-orange uppercase">
+                Roast Schedule
               </p>
-              <p className="mt-2 text-[13.5px] leading-snug text-cream/75">
-                Small-batch drum roast every Tuesday. Rested 7 days for peak
-                sweetness.
-              </p>
-            </div>
-          </EditorialReveal>
+              <div className="mt-6">
+                <p className="font-display text-5xl leading-none text-cream tabular-nums">
+                  12 kg
+                </p>
+                <p className="mt-2 text-[13.5px] leading-snug text-cream/75">
+                  Small-batch drum roast every Tuesday. Rested 7 days for peak
+                  sweetness.
+                </p>
+              </div>
+            </EditorialReveal>
 
-          {/* Cell 4: Cupping Table Origin Ledger Tile */}
-          <EditorialReveal
-            delay={0.14}
-            className="flex flex-col justify-between rounded-[26px] border border-espresso/12 bg-[#FCF8F2] p-6 lg:col-span-3"
-          >
-            <p className="text-[10.5px] font-bold tracking-[0.18em] text-burnt uppercase">
-              On the Cupping Table
-            </p>
-            <ul className="mt-4 divide-y divide-espresso/10">
-              {ROAST_ORIGINS.map((lot) => (
-                <li key={lot.name} className="py-2 first:pt-0 last:pb-0">
-                  <p className="text-[13.5px] font-bold text-espresso">
-                    {lot.name}
-                  </p>
-                  <p className="text-[11.5px] text-charcoal-soft">
-                    {lot.region} &middot;{' '}
-                    <span className="font-semibold text-burnt">
-                      {lot.process}
-                    </span>
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </EditorialReveal>
+            <EditorialReveal
+              delay={0.14}
+              className="flex flex-1 flex-col justify-between rounded-[26px] border border-espresso/12 bg-[#FCF8F2] p-6"
+            >
+              <p className="text-[10.5px] font-bold tracking-[0.18em] text-burnt uppercase">
+                On the Cupping Table
+              </p>
+              <ul className="mt-4 divide-y divide-espresso/10">
+                {ROAST_ORIGINS.map((lot) => (
+                  <li key={lot.name} className="py-2 first:pt-0 last:pb-0">
+                    <p className="text-[13.5px] font-bold text-espresso">
+                      {lot.name}
+                    </p>
+                    <p className="text-[11.5px] text-charcoal-soft">
+                      {lot.region} &middot;{' '}
+                      <span className="font-semibold text-burnt">
+                        {lot.process}
+                      </span>
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </EditorialReveal>
+          </div>
         </div>
       </div>
     </section>

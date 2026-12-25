@@ -86,7 +86,7 @@ export function Navbar({ onOpenOrderPreview, previewCount }: NavbarProps) {
       }`}
     >
       {/* Left Navigation Links (Desktop) / Mobile Hamburger */}
-      <div className="flex items-center">
+      <div className="flex items-center justify-self-start">
         <nav
           aria-label={isCompact ? 'Floating navigation' : 'Primary navigation'}
           className="hidden items-center gap-5 lg:flex xl:gap-7"
@@ -117,7 +117,7 @@ export function Navbar({ onOpenOrderPreview, previewCount }: NavbarProps) {
       {/* Centered Brand Logo Mark + Condensed Wordmark */}
       <a
         href="#top"
-        className="group flex items-center justify-center gap-1.5 text-espresso transition-transform duration-300 hover:scale-[1.03] sm:gap-2"
+        className="group flex items-center justify-center justify-self-center gap-1.5 text-espresso transition-transform duration-300 hover:scale-[1.03] sm:gap-2"
         aria-label={`${BRAND.name} Home`}
       >
         <BrandBeanMark className="h-5 w-7 shrink-0 sm:h-6 sm:w-8" />
@@ -127,7 +127,7 @@ export function Navbar({ onOpenOrderPreview, previewCount }: NavbarProps) {
       </a>
 
       {/* Right Burnt-Orange Pill CTA */}
-      <div className="flex items-center justify-end">
+      <div className="flex items-center justify-end justify-self-end">
         <button
           type="button"
           onClick={onOpenOrderPreview}

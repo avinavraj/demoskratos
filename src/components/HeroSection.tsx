@@ -157,7 +157,7 @@ export function HeroSection({ ready }: HeroSectionProps) {
         </h1>
 
         {/* Main Hero Bento + Real Photographed Two-Layer Splash Stage */}
-        <div className="relative mt-2 grid w-full grid-cols-1 items-center gap-5 sm:grid-cols-2 lg:-mt-6 lg:grid-cols-12 lg:gap-4">
+        <div className="relative mt-2 grid w-full grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:-mt-6 lg:grid-cols-12 lg:items-end lg:gap-5">
           {/* LEFT BENTO MINI-STACK */}
           <motion.div
             style={prefersReduced ? undefined : { y: sideLeftY }}
@@ -172,11 +172,11 @@ export function HeroSection({ ready }: HeroSectionProps) {
                 transition: { duration: 0.78, delay: 0.42, ease: EDITORIAL_EASE },
               },
             }}
-            className="order-2 flex flex-col gap-3 lg:order-none lg:col-span-3 lg:self-end lg:pb-6"
+            className="order-2 flex h-full flex-col justify-between gap-3 lg:order-none lg:col-span-3 lg:h-auto lg:self-end lg:pb-6"
           >
             <a
               href="#menu"
-              className="group flex items-center gap-3.5 rounded-[22px] border border-espresso/12 bg-[#FCF8F2]/92 p-3 shadow-[0_14px_32px_rgba(75,29,13,0.1)] backdrop-blur-xs transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_38px_rgba(75,29,13,0.16)]"
+              className="group flex min-h-[116px] flex-1 items-center gap-3.5 rounded-[22px] border border-espresso/12 bg-[#FCF8F2]/92 p-3.5 shadow-[0_14px_32px_rgba(75,29,13,0.1)] backdrop-blur-xs transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_38px_rgba(75,29,13,0.16)] lg:flex-none"
             >
               <img
                 src={seasonalDrink.image}
@@ -200,7 +200,7 @@ export function HeroSection({ ready }: HeroSectionProps) {
               </span>
             </a>
 
-            <div className="flex items-center justify-between gap-3 rounded-[20px] bg-espresso-dark px-4 py-3.5 text-cream shadow-[0_14px_30px_rgba(75,29,13,0.18)]">
+            <div className="flex min-h-[76px] items-center justify-between gap-3 rounded-[20px] bg-espresso-dark px-4 py-3.5 text-cream shadow-[0_14px_30px_rgba(75,29,13,0.18)]">
               <div className="min-w-0">
                 <p className="flex items-center gap-1.5 text-[10px] font-bold tracking-[0.16em] text-warm-orange uppercase">
                   <span className="h-1.5 w-1.5 rounded-full bg-warm-orange" aria-hidden="true" />
@@ -334,9 +334,9 @@ export function HeroSection({ ready }: HeroSectionProps) {
                 transition: { duration: 0.78, delay: 0.48, ease: EDITORIAL_EASE },
               },
             }}
-            className="order-3 flex flex-col gap-3 lg:order-none lg:col-span-3 lg:self-end lg:pb-6"
+            className="order-3 flex h-full flex-col justify-between gap-3 lg:order-none lg:col-span-3 lg:h-auto lg:self-end lg:pb-6"
           >
-            <div className="rounded-[22px] border border-espresso/12 bg-[#FCF8F2]/92 p-4 shadow-[0_14px_32px_rgba(75,29,13,0.1)] backdrop-blur-xs">
+            <div className="flex min-h-[116px] flex-1 flex-col justify-center rounded-[22px] border border-espresso/12 bg-[#FCF8F2]/92 p-3.5 shadow-[0_14px_32px_rgba(75,29,13,0.1)] backdrop-blur-xs lg:flex-none">
               <div className="flex items-center gap-3">
                 <img
                   src={galleryBeans}
@@ -358,8 +358,8 @@ export function HeroSection({ ready }: HeroSectionProps) {
               </p>
             </div>
 
-            <div className="grid grid-cols-2 gap-3">
-              <div className="rounded-[20px] border border-espresso/12 bg-cream/92 px-4 py-3.5 text-center shadow-[0_10px_22px_rgba(75,29,13,0.06)]">
+            <div className="grid min-h-[76px] grid-cols-2 gap-3">
+              <div className="flex flex-col items-center justify-center rounded-[20px] border border-espresso/12 bg-cream/92 px-4 py-3 text-center shadow-[0_10px_22px_rgba(75,29,13,0.06)]">
                 <p className="font-display text-2xl leading-none text-espresso tabular-nums">
                   12 kg
                 </p>
@@ -367,7 +367,7 @@ export function HeroSection({ ready }: HeroSectionProps) {
                   Batch Size
                 </p>
               </div>
-              <div className="rounded-[20px] bg-burnt px-4 py-3.5 text-center text-cream shadow-[0_10px_24px_rgba(198,91,50,0.28)]">
+              <div className="flex flex-col items-center justify-center rounded-[20px] bg-burnt px-4 py-3 text-center text-cream shadow-[0_10px_24px_rgba(198,91,50,0.28)]">
                 <p className="font-display text-2xl leading-none tabular-nums">
                   18 hr
                 </p>

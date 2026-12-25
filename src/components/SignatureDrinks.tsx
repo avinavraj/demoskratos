@@ -98,13 +98,14 @@ export function SignatureDrinks({ onAddToPreview }: SignatureDrinksProps) {
         {/* Tight Interlocking 12-Column Bento Menu Grid */}
         <motion.div
           layout
-          className="grid grid-cols-1 gap-3.5 sm:gap-4 md:grid-cols-12"
+          className="grid grid-cols-1 items-stretch gap-3.5 sm:gap-4 md:grid-cols-12"
         >
           <AnimatePresence mode="popLayout">
             {filtered.map((drink, idx) => {
               const isLead = isAll && idx === 0;
               const isSecond = isAll && idx === 1;
               const isSand = isAll && idx === 3;
+              const isPair = !isAll && filtered.length === 2;
 
               const spanClass = isAll
                 ? isLead
@@ -112,7 +113,9 @@ export function SignatureDrinks({ onAddToPreview }: SignatureDrinksProps) {
                   : isSecond
                     ? 'md:col-span-6 lg:col-span-5'
                     : 'md:col-span-6 lg:col-span-4'
-                : 'md:col-span-6 lg:col-span-4';
+                : isPair
+                  ? 'md:col-span-6 lg:col-span-6'
+                  : 'md:col-span-6 lg:col-span-4';
 
               const surfaceClass = isLead
                 ? 'bg-espresso-dark text-cream'
@@ -140,7 +143,7 @@ export function SignatureDrinks({ onAddToPreview }: SignatureDrinksProps) {
                     delay: prefersReduced ? 0 : idx * 0.04,
                     ease: EDITORIAL_EASE,
                   }}
-                  className={`group flex overflow-hidden rounded-[24px] p-3.5 transition-shadow duration-300 hover:shadow-[0_16px_36px_rgba(75,29,13,0.12)] sm:p-4 ${
+                  className={`group flex h-full overflow-hidden rounded-[24px] p-3.5 transition-shadow duration-300 hover:shadow-[0_16px_36px_rgba(75,29,13,0.12)] sm:p-4 ${
                     isLead
                       ? 'flex-col sm:flex-row sm:items-stretch sm:gap-5'
                       : 'flex-col'
@@ -251,14 +254,14 @@ export function SignatureDrinks({ onAddToPreview }: SignatureDrinksProps) {
         </motion.div>
 
         {/* Bottom Interlocking Bento Extras Strip */}
-        <div className="mt-3.5 grid grid-cols-2 gap-3.5 sm:mt-4 sm:gap-4 lg:grid-cols-4">
+        <div className="mt-3.5 grid grid-cols-2 items-stretch gap-3.5 sm:mt-4 sm:gap-4 lg:grid-cols-4">
           {MENU_EXTRAS.map((extra, idx) => (
             <EditorialReveal
               key={extra.label}
               delay={0.04 * idx}
-              className="flex flex-col justify-between rounded-[20px] border border-espresso/12 bg-cream/90 px-4 py-4 sm:px-5"
+              className="flex h-full flex-col justify-between rounded-[20px] border border-espresso/12 bg-cream/90 px-4 py-4 sm:px-5"
             >
-              <div className="flex items-start justify-between gap-2">
+              <div className="flex items-baseline justify-between gap-2">
                 <span className="text-[13px] font-bold text-espresso">
                   {extra.label}
                 </span>

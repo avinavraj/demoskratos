@@ -214,8 +214,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Filter Bar',
     image: galleryPour,
     alt: 'Matte charcoal gooseneck kettle pouring hot water in a delicate stream into a ceramic dripper',
-    span: 'md:col-span-4',
-    aspect: 'aspect-[4/5]',
+    span: 'sm:col-span-1 md:col-span-4',
+    aspect: 'aspect-[4/3] md:aspect-auto md:h-[340px] lg:h-[400px]',
   },
   {
     id: 'gal-corner',
@@ -223,8 +223,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Cafe Space',
     image: galleryCorner,
     alt: 'Sunlit cafe corner with dark walnut bench, travertine table, iced coffee, and terracotta vessel',
-    span: 'md:col-span-8',
-    aspect: 'aspect-[16/10] md:aspect-[16/9]',
+    span: 'sm:col-span-1 md:col-span-8',
+    aspect: 'aspect-[4/3] md:aspect-auto md:h-[340px] lg:h-[400px]',
   },
   {
     id: 'gal-roastery',
@@ -232,8 +232,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Roastery',
     image: storyRoastery,
     alt: 'Roaster hand inspecting freshly roasted chestnut-brown coffee beans in a brass cooling tray',
-    span: 'md:col-span-5',
-    aspect: 'aspect-[4/5]',
+    span: 'sm:col-span-1 md:col-span-5',
+    aspect: 'aspect-[4/3] md:aspect-auto md:h-[300px] lg:h-[360px]',
   },
   {
     id: 'gal-beans',
@@ -241,8 +241,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Green & Roasted',
     image: galleryBeans,
     alt: 'Macro view of glossy roasted single-origin coffee beans scattered across warm cream linen',
-    span: 'md:col-span-3',
-    aspect: 'aspect-[4/5] md:aspect-auto',
+    span: 'sm:col-span-1 md:col-span-3',
+    aspect: 'aspect-[4/3] md:aspect-auto md:h-[300px] lg:h-[360px]',
   },
   {
     id: 'gal-barista',
@@ -250,8 +250,8 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Espresso Bar',
     image: experienceBarista,
     alt: 'Barista in calm focus pulling an espresso shot in warm morning light',
-    span: 'md:col-span-4',
-    aspect: 'aspect-[4/5]',
+    span: 'sm:col-span-2 md:col-span-4',
+    aspect: 'aspect-[16/10] md:aspect-auto md:h-[300px] lg:h-[360px]',
   },
 ];
 
