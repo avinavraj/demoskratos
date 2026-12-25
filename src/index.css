@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F7F0E5;
+  --color-stage: #EFE9DF;
+  --color-cream-deep: #E8DEC9;
+  --color-espresso: #6A2B14;
+  --color-espresso-dark: #4B1D0D;
+  --color-burnt: #C65B32;
+  --color-orange-cta: #DF7441;
+  --color-warm-orange: #E99454;
+  --color-charcoal: #28221E;
+  --color-charcoal-soft: #594A42;
+
+  --font-display: "Anton", Impact, "Arial Narrow", sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F7F0E5;
+    color: #28221E;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #F7F0E5;
+    color: #28221E;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: #C65B32;
+    color: #F7F0E5;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #C65B32;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Signature outer burnt-to-warm orange studio stage frame */
+.orange-stage-frame {
+  background: linear-gradient(135deg, #C65B32 0%, #DB713E 48%, #E99454 100%);
+}
+
+/* Crisp subtle vertical architectural column lines */
+.poster-grid-lines {
+  background-image: linear-gradient(
+    to right,
+    rgba(106, 43, 20, 0.055) 1px,
+    transparent 1px
+  );
+  background-size: calc(100% / 6) 100%;
+  background-position: center top;
+}
+
+/* Soft diagonal afternoon sunlight rays across the cream hero stage */
+.hero-sunlight {
+  background-image:
+    linear-gradient(
+      128deg,
+      rgba(255, 250, 240, 0.55) 0%,
+      rgba(255, 250, 240, 0) 34%,
+      rgba(233, 148, 84, 0.09) 56%,
+      rgba(255, 250, 240, 0.42) 72%,
+      rgba(255, 250, 240, 0) 100%
+    );
+}
+
+/* Subtle tactile paper grain overlay */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 240px 240px;
+}
+
+.font-display-tight {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+
+@keyframes marquee-slide {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-slide 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
