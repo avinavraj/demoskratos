@@ -89,7 +89,7 @@ export function Footer() {
             {subscribed ? (
               <p className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-cream">
                 <Check className="h-4 w-4 text-warm-orange" aria-hidden="true" />
-                <span>You&rsquo;re subscribed — see you next Tuesday.</span>
+                <span>You&rsquo;re on the list. Demo only: nothing was sent.</span>
               </p>
             ) : (
               <form
@@ -217,7 +217,14 @@ export function Footer() {
             {BRAND.city}
           </p>
           <div className="flex items-center gap-6">
-            <span>{BRAND.handle}</span>
+            <a
+              href={BRAND.creditUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-cream/62 transition-colors hover:text-warm-orange"
+            >
+              {BRAND.creditLabel}
+            </a>
             <button
               type="button"
               onClick={scrollToTop}

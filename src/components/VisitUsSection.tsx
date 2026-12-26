@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpRight, Check, Clock, Copy, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, Check, Clock, Copy, Mail, MapPin, Phone } from 'lucide-react';
 import { EXPERIENCE_MEDIA, VISIT_INFO } from '../data/cafeData';
 import {
   EditorialImageReveal,
@@ -39,7 +39,7 @@ export function VisitUsSection() {
               />
             </EditorialImageReveal>
             <div className="mt-4 flex items-center justify-between border-b border-espresso/12 pb-3 text-[11px] font-medium tracking-[0.14em] text-espresso/60 uppercase">
-              <span>248 NW Flanders St</span>
+              <span>14 Mill Row</span>
               <span>Walk-In Welcome</span>
             </div>
           </div>
@@ -48,7 +48,7 @@ export function VisitUsSection() {
           <div className="lg:col-span-6 lg:col-start-7">
             <EditorialReveal>
               <p className="mb-4 text-[11px] font-bold tracking-[0.2em] text-burnt uppercase">
-                Flagship Cafe &middot; Pearl District
+                Flagship Cafe &middot; Old Quarter
               </p>
             </EditorialReveal>
 
@@ -57,7 +57,7 @@ export function VisitUsSection() {
               className="font-display-tight text-[clamp(2.8rem,6.8vw,5.4rem)] text-espresso"
             >
               <MaskedTextReveal>
-                VISIT <span className="text-burnt">FLANDERS ST.</span>
+                VISIT <span className="text-burnt">MILL ROW.</span>
               </MaskedTextReveal>
             </h2>
 
@@ -155,14 +155,12 @@ export function VisitUsSection() {
 
             <EditorialReveal delay={0.22} className="mt-8">
               <a
-                href={VISIT_INFO.mapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#menu"
                 className="group inline-flex items-center gap-2 rounded-full bg-espresso px-7 py-3.5 text-[11.5px] font-semibold tracking-[0.12em] text-cream uppercase transition-colors duration-300 hover:bg-burnt"
               >
-                <span>Get Directions</span>
-                <ArrowUpRight
-                  className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                <span>See the Menu</span>
+                <ArrowRight
+                  className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
                   aria-hidden="true"
                 />
               </a>

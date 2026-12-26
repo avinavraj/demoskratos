@@ -204,7 +204,7 @@ export function HeroSection({ ready }: HeroSectionProps) {
               <div className="min-w-0">
                 <p className="flex items-center gap-1.5 text-[10px] font-bold tracking-[0.16em] text-warm-orange uppercase">
                   <span className="h-1.5 w-1.5 rounded-full bg-warm-orange" aria-hidden="true" />
-                  Open Daily
+                  Open Weekdays
                 </p>
                 <p className="mt-0.5 flex items-center gap-1.5 truncate text-[12.5px] text-cream/85 tabular-nums">
                   <Clock className="h-3 w-3 shrink-0 text-cream/55" aria-hidden="true" />
@@ -213,7 +213,7 @@ export function HeroSection({ ready }: HeroSectionProps) {
               </div>
               <a
                 href="#visit"
-                aria-label="Directions to Flanders Street cafe"
+                aria-label="Visit Mill Row cafe"
                 className="flex items-center gap-1 rounded-full bg-cream/12 px-3 py-1.5 text-[10px] font-semibold tracking-[0.1em] text-cream uppercase transition-colors hover:bg-orange-cta"
               >
                 <MapPin className="h-3 w-3" aria-hidden="true" />

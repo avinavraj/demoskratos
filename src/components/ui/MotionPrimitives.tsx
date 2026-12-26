@@ -21,21 +21,32 @@ export function MaskedTextReveal({
   const MotionTag = motion[as];
 
   return (
-    <span className="block overflow-hidden">
+    <motion.span
+      className="block overflow-hidden"
+      initial={prefersReduced ? 'visible' : 'hidden'}
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <MotionTag
         className={`block ${className}`}
-        initial={prefersReduced ? { opacity: 1 } : { y: '105%', opacity: 0.01 }}
-        whileInView={prefersReduced ? { opacity: 1 } : { y: '0%', opacity: 1 }}
-        viewport={{ once: true, amount: 0.2 }}
-        transition={{
-          duration: prefersReduced ? 0 : 0.85,
-          delay: prefersReduced ? 0 : delay,
-          ease: EDITORIAL_EASE,
+        variants={{
+          hidden: prefersReduced
+            ? { y: '0%', opacity: 1 }
+            : { y: '105%', opacity: 0.01 },
+          visible: {
+            y: '0%',
+            opacity: 1,
+            transition: {
+              duration: prefersReduced ? 0 : 0.85,
+              delay: prefersReduced ? 0 : delay,
+              ease: EDITORIAL_EASE,
+            },
+          },
         }}
       >
         {children}
       </MotionTag>
-    </span>
+    </motion.span>
   );
 }
 

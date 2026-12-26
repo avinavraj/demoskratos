@@ -17,15 +17,16 @@ import galleryCorner from '../assets/gallery-corner.jpg';
 export const BRAND = {
   name: 'SOLEN',
   fullName: 'Solen Coffee Co.',
-  city: 'Portland, OR',
-  neighborhood: 'Pearl District',
+  city: 'Alder Bay',
+  neighborhood: 'Old Quarter',
   descriptor: 'Specialty Roaster & Cafe',
-  tagline: 'Seasonal single-origin espresso and slow pours, roasted weekly on Flanders Street.',
-  announcement: 'New Autumn Lot — Washed Ethiopia Gedeb now pouring on espresso & filter',
+  tagline: 'Seasonal single-origin espresso and slow pours, roasted weekly on Mill Row.',
+  announcement: 'New Season Lot — Washed Ethiopia Gedeb now pouring on espresso & filter',
   announcementCta: 'View Menu',
   founded: '2019',
   year: '2026',
-  handle: '@solencoffee',
+  creditLabel: 'Concept by Reach Orion',
+  creditUrl: 'https://reachorion.net',
 };
 
 export const HERO_MEDIA = {
@@ -256,26 +257,24 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 ];
 
 export const ROAST_ORIGINS = [
-  { name: 'Finca La Palma', region: 'Huila, Colombia', process: 'Washed' },
-  { name: 'Gedeb Station', region: 'Yirgacheffe, Ethiopia', process: 'Washed' },
-  { name: 'La Minita Micro-Lot', region: 'Tarrazú, Costa Rica', process: 'Honey' },
+  { name: 'Huila Lot 12', region: 'Huila, Colombia', process: 'Washed' },
+  { name: 'Gedeb Lot 04', region: 'Yirgacheffe, Ethiopia', process: 'Washed' },
+  { name: 'Tarrazú Lot 08', region: 'Tarrazú, Costa Rica', process: 'Honey' },
 ];
 
 export const VISIT_INFO = {
-  heading: 'Visit Flanders Street',
-  addressLines: ['248 NW Flanders St', 'Pearl District, Portland', 'OR 97209'],
-  fullAddress: '248 NW Flanders St, Portland, OR 97209',
+  heading: 'Visit Mill Row',
+  addressLines: ['14 Mill Row', 'Old Quarter', 'Alder Bay'],
+  fullAddress: '14 Mill Row, Old Quarter, Alder Bay',
   hours: [
     { days: 'Mon – Fri', time: '7:00 AM – 6:00 PM' },
     { days: 'Sat – Sun', time: '8:00 AM – 7:00 PM' },
   ],
   contact: {
-    phone: '+1 (503) 555-0194',
-    email: 'hello@solencoffee.com',
+    phone: '+1 (555) 555-0194',
+    email: 'hello@solencoffee.example',
   },
-  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=248+NW+Flanders+St+Portland+OR+97209',
   socials: [
-    { label: 'Instagram', href: 'https://instagram.com' },
     { label: 'Journal', href: '#story' },
     { label: 'Playlists', href: '#experience' },
   ],

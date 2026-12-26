@@ -3,8 +3,8 @@ const MARQUEE_ITEMS = [
   'Huila · Colombia',
   'Tarrazú · Costa Rica',
   'Roasted Every Tuesday',
-  'Pearl District · Portland',
-  'Open Daily at 7 AM',
+  'Old Quarter · Alder Bay',
+  'Open Daily',
 ];
 
 export function MarqueeStrip() {

@@ -30,16 +30,15 @@ export function BrandStory() {
               >
                 <MaskedTextReveal>ROASTED IN THE</MaskedTextReveal>
                 <MaskedTextReveal delay={0.08} className="text-burnt">
-                  PEARL DISTRICT.
+                  OLD QUARTER.
                 </MaskedTextReveal>
               </h2>
             </div>
 
             <EditorialReveal delay={0.14} className="mt-8 space-y-4">
               <p className="text-[16px] leading-[1.65] text-charcoal sm:text-[17px]">
-                Started in {BRAND.founded} by roaster Hannah Sato and barista
-                David Okafor around a single 12 kg drum roaster on NW Flanders
-                Street. One simple goal: sweet, balanced coffees without the
+                Started in {BRAND.founded} around a single 12 kg drum roaster on
+                Mill Row. One simple goal: sweet, balanced coffees without the
                 pretense.
               </p>
               <p className="text-[14px] leading-[1.7] text-charcoal-soft">

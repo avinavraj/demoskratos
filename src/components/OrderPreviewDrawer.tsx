@@ -85,7 +85,7 @@ export function OrderPreviewDrawer({
                   Order Bag
                 </h2>
                 <p className="text-[11px] font-semibold tracking-[0.14em] text-burnt uppercase">
-                  {totalCups} {totalCups === 1 ? 'Item' : 'Items'} &middot; Pickup at Flanders St.
+                  {totalCups} {totalCups === 1 ? 'Item' : 'Items'} &middot; Pickup at Mill Row
                 </p>
               </div>
               <button
@@ -186,7 +186,7 @@ export function OrderPreviewDrawer({
                 </span>
               </div>
               <p className="mt-1.5 text-xs text-charcoal-soft">
-                Ready in about 8–10 minutes at 248 NW Flanders St. Demo mode: no
+                Ready in about 8–10 minutes at 14 Mill Row. Demo mode: no
                 payment is processed.
               </p>
               <div className="mt-4 flex gap-3">

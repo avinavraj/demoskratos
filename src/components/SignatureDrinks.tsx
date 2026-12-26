@@ -20,7 +20,7 @@ const MENU_EXTRAS = [
   { label: 'Barista Oat / Almond', price: '+$0.75', detail: 'Steamed or over ice' },
   { label: 'Extra Ristretto Shot', price: '+$1.50', detail: 'House blend or single origin' },
   { label: '250g Whole-Bean Bag', price: '$18.00', detail: 'Roasted this Tuesday' },
-  { label: 'Express Pickup', price: '8 min', detail: 'Ready at Flanders St. bar' },
+  { label: 'Express Pickup', price: '8 min', detail: 'Ready at Mill Row bar' },
 ];
 
 export function SignatureDrinks({ onAddToPreview }: SignatureDrinksProps) {
@@ -44,7 +44,7 @@ export function SignatureDrinks({ onAddToPreview }: SignatureDrinksProps) {
           <div>
             <EditorialReveal>
               <p className="mb-2.5 text-[11px] font-bold tracking-[0.2em] text-burnt uppercase">
-                Autumn Menu &middot; Espresso &amp; Cold Bar
+                Seasonal Menu &middot; Espresso &amp; Cold Bar
               </p>
             </EditorialReveal>
 
